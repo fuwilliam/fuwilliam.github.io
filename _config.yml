@@ -9,6 +9,8 @@ version: 2
 name: William Fu
 title: Data & Analytics Engineer
 email: williamfuu@gmail.com
+url: https://fuwilliam.github.io
+description: William Fu, Data & Analytics Engineer. About 8 years working with data, mostly SQL, dbt and BigQuery.
 
 # Dark Mode (true/false/never)
 darkmode: false
@@ -25,13 +27,13 @@ additional_links:
 # About Section
 about_profile_image: images/profile2.png
 about_content: |
-  Hey! I'm Fu and I have about 8 years of experience working with data, more recently focusing in analytics engineering. I find enjoyment in interpreting and wrangling data into assets that facilitate access to reliable, actionable information!
+  Hey! I'm Fu and I have about 8 years of experience working with data, more recently focusing on analytics engineering. I find enjoyment in interpreting and wrangling data into assets that facilitate access to reliable, actionable information!
 
   I started my career as an Excel guy, began constructing dashboards with various data viz tools, and then moved on to building ETL pipelines and delivering data models. With this baggage, I've been shifting towards learning SWE skills and best practices to keep up and become a better fit for the rapidly evolving fields of analytics and data engineering. 
 
-  I'm pretty confident with: <mark>SQL</mark>, <mark>dbt</mark>, <mark>BigQuery</mark>, <mark>Power BI</mark>, <mark>git</mark>
+  I'm pretty confident with: <mark>SQL</mark>, <mark>dbt</mark>, <mark>BigQuery</mark>, <mark>GCP</mark>, <mark>Power BI</mark>, <mark>git</mark>
 
-  I'm fairly comfortable with: <mark>Python</mark>, <mark>Airbyte</mark>, <mark>Prefect</mark>, <mark>Tableau</mark>
+  I'm fairly comfortable with: <mark>Python</mark>, <mark>Pulumi</mark>, <mark>Airbyte</mark>, <mark>Prefect</mark>, <mark>Tableau</mark>
 
   I know the basics of: <mark>Airflow</mark>, <mark>Spark</mark>, <mark>Scala</mark>, <mark>Docker</mark>
 
@@ -46,11 +48,11 @@ content:
         sub_title: Senior Data Engineer
         caption: 01/2025 - Current
         description: |
-            - Led the migration of customer churn models to an automated, IaC-managed pipeline, moving 140+ BigQuery
-            tables and 300+ stored procedures into a version-controlled BI layer;
+            - Led the migration of churn models for Wireline products to an automated, IaC-managed and
+            version-controlled BigQuery pipeline;
 
-            - Reduced SQL codebase by 98% (108k to 1.4k lines) by consolidating seven legacy stacks
-            into one, and created nine shared feature tables that other programs can reuse;
+            - Reduced the churn models' SQL codebase by 98%, consolidating multiple legacy stacks into one,
+            and created shared feature tables that other programs can reuse;
 
             - Developed data transformation pipelines using Pulumi (IaC), orchestrating BigQuery, Workflows, and
             Eventarc. Used Jinja templating to refactor legacy YAML into modular configs, ensuring DRY code;
@@ -105,6 +107,8 @@ content:
               Learned about Spark UI and performance optimization to reduce
               lead time and ensure data freshness;
 
+            - Designed dimensional models, with fact and dimension tables;
+
             - Deployed multiple bespoke SQL tests to monitor and warn users of potential
               upstream anomalies or data quality issues in key datasets.
 
@@ -134,8 +138,6 @@ content:
       - layout: left
         title: Portocred
         border: weak
-        link: portocred.com.br
-        # link_text: boringcompany.com
         sub_title: BI Analyst II
         caption: 08/2019 - 04/2020
         description: | # this will include new lines to allow paragraphs
@@ -143,8 +145,8 @@ content:
             - Developed ETL pipeline for Salesforce Marketing Cloud data for CRM data analysis. 
               Implemented version control and automation of SSIS packages through BIML scripting;
 
-            - Built CRM campaign performance dashboards in Power BI, creating cost
-              effectiveness, conversion rate, NPS, amongst other KPIs;
+            - Built CRM campaign performance dashboards in Power BI, tracking cost
+              effectiveness, conversion rate, NPS and other KPIs;
 
             - Performed and enabled deep-dive analysis over CRM campaign
               performance, empowering marketing efforts. Insights
@@ -158,7 +160,7 @@ content:
         link: dllgroup.com
         # link_text: boringcompany.com
         sub_title: BI Analyst I
-        caption: 07/2017 – 08/2019
+        caption: 07/2017 - 08/2019
         description: | # this will include new lines to allow paragraphs
             - Became point of reference for Qlik Sense development - built
             Brazil’s KPI dashboard, which was popularized globally. Usage of
@@ -172,7 +174,7 @@ content:
             - Created a dynamic sales reporting tool to support management, with a Power Query (M) / Power Pivot
             (DAX) based data model in Excel;
             
-            - Member on the winning team of a global innovation competition.
+            - Member of the winning team of a global innovation competition.
             Created and presented a pitch to the company’s executive board.
             Awarded with EUR 125k to implement the idea.
 
@@ -192,22 +194,18 @@ content:
           This project was conceived through a combination of my fandom of hip hop and my desire to
           learn and practice some software and data engineering skills.
 
-          A list of hip hop / rap artists are compiled with certain criteria from the <mark>Spotify API</mark>
-          and loaded to a <mark>Supabase</mark> database.
+          Artist and track data is pulled from Spotify with <mark>Python</mark> and loaded to <mark>MotherDuck</mark>.
+          Staging and mart models are built, tested and documented via <mark>dbt</mark>, with a daily refresh running on
+          <mark>GitHub Actions</mark>.
 
-          Through a <mark>Flask</mark> web app, users are prompted to choose between two artists in a head-to-head matchup. 
-          With the matchup results, the data is extracted to <mark>GCS</mark> and loaded to <mark>BigQuery</mark>.
+          Through a <mark>Next.js</mark> web app, users choose between two artists in a head-to-head matchup or a bracket,
+          and the results feed an Elo ranking.
 
-          Staging and mart models are built and documented via <mark>dbt</mark>, then metrics are visualized 
-          in a <mark>Power BI</mark> dashboard. A local instance of <mark>Airflow</mark> orchestrates the ELT pipeline.
+          The first version ran on <mark>Supabase</mark>, <mark>GCS</mark>, <mark>BigQuery</mark> and <mark>Airflow</mark>,
+          until Spotify restricted its API and I rebuilt it on a free stack.
 
           Overall, building this project has helped me bridge the gap between my BI centered background 
           and the skillset of the modern analytics engineer (plus some web dev basics!), while hopefully settling some music related debates.
-
-          <p float="center">
-            <img src="images/demo.png" width="570" />
-            <img src="images/architecture_zoom.png" width="548" /> 
-          </p>
 
   - title: Certifications
     layout: text
@@ -229,7 +227,7 @@ content:
         </div>
         <div class="col-xs-12 col-sm-6 details">
           <h4 style="font-weight: 500">DA-100 Power BI</h4>
-          <p><b>Microsoft Data Analyst Associate</b><br>02/2021 - <a href="https://fuwilliam.github.io/pdfs/document.pdf" target="_blank"><em>certificate</em></a></p>
+          <p><b>Microsoft Data Analyst Associate</b><br>02/2021 (expired 02/2023) - <a href="https://fuwilliam.github.io/pdfs/document.pdf" target="_blank"><em>certificate</em></a></p>
         </div>
       </div>
 
