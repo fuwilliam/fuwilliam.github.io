@@ -210,28 +210,28 @@ content:
           </p>
 
   - title: Certifications
-    layout: list
-    content:
-      - layout: left
-        title: Gemini Enterprise Certified Partner Specialist
-        sub_title: Google Cloud
-        caption: 2026
-      - layout: left
-        title: Professional Data Engineer
-        link: https://fuwilliam.github.io/pdfs/ProfessionalDataEngineer20251115-31-p5lbwo.pdf
-        link_text: certificate
-        sub_title: Google Cloud
-        caption: 11/2025
-      - layout: left
-        title: SQL Analyst Associate
-        sub_title: Databricks Academy
-        caption: 06/2021
-      - layout: left
-        title: DA-100 Power BI
-        link: https://fuwilliam.github.io/pdfs/document.pdf
-        link_text: certificate
-        sub_title: Microsoft Data Analyst Associate
-        caption: 02/2021
+    layout: text
+    content: | # html grid: two columns on desktop, one on mobile
+      <div class="row layout-left">
+        <div class="col-xs-12 col-sm-6 details">
+          <h4 style="font-weight: 500">Gemini Enterprise Certified Partner Specialist</h4>
+          <p><b>Google Cloud</b><br>2026</p>
+        </div>
+        <div class="col-xs-12 col-sm-6 details">
+          <h4 style="font-weight: 500">Professional Data Engineer</h4>
+          <p><b>Google Cloud</b><br>11/2025 - <a href="https://fuwilliam.github.io/pdfs/ProfessionalDataEngineer20251115-31-p5lbwo.pdf" target="_blank"><em>certificate</em></a></p>
+        </div>
+      </div>
+      <div class="row layout-left">
+        <div class="col-xs-12 col-sm-6 details">
+          <h4 style="font-weight: 500">SQL Analyst Associate</h4>
+          <p><b>Databricks Academy</b><br>06/2021</p>
+        </div>
+        <div class="col-xs-12 col-sm-6 details">
+          <h4 style="font-weight: 500">DA-100 Power BI</h4>
+          <p><b>Microsoft Data Analyst Associate</b><br>02/2021 - <a href="https://fuwilliam.github.io/pdfs/document.pdf" target="_blank"><em>certificate</em></a></p>
+        </div>
+      </div>
 
   - title: Education # Title for the section
     layout: list # Type of content section (list/text)
