@@ -207,6 +207,10 @@ content:
           Overall, building this project has helped me bridge the gap between my BI centered background 
           and the skillset of the modern analytics engineer (plus some web dev basics!), while hopefully settling some music related debates.
 
+          <p style="text-align: center">
+            <a href="https://battle-rap.vercel.app" target="_blank"><img src="images/battle-rap.jpg" alt="Battle Rap matchup: Kendrick Lamar vs Drake" style="width: 100%; max-width: 760px; border-radius: 8px" /></a>
+          </p>
+
   - title: Certifications
     layout: text
     content: | # html grid: two columns on desktop, one on mobile
