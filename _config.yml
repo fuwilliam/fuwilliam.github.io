@@ -31,9 +31,9 @@ about_content: |
 
   I'm pretty confident with: <mark>SQL</mark>, <mark>dbt</mark>, <mark>BigQuery</mark>, <mark>Power BI</mark>, <mark>git</mark>
 
-  I'm fairly comfortable with: <mark>Python</mark>, <mark>Airbyte</mark>, <mark>Prefect</mark>, <mark>Airflow</mark>, <mark>Tableau</mark>
+  I'm fairly comfortable with: <mark>Python</mark>, <mark>Airbyte</mark>, <mark>Prefect</mark>, <mark>Tableau</mark>
 
-  I know the basics of: <mark>Spark</mark>, <mark>Scala</mark>, <mark>Docker</mark>
+  I know the basics of: <mark>Airflow</mark>, <mark>Spark</mark>, <mark>Scala</mark>, <mark>Docker</mark>
 
 content:
   - title: Experience
