@@ -46,17 +46,25 @@ content:
         sub_title: Senior Data Engineer
         caption: 01/2025 - Current
         description: |
+            - Led the migration of customer churn models to an automated, IaC-managed pipeline, moving 140+ BigQuery
+            tables and 300+ stored procedures into a version-controlled BI layer;
+
+            - Reduced SQL codebase by 98% (108k to 1.4k lines) by consolidating seven legacy stacks
+            into one, and created nine shared feature tables that other programs can reuse;
+
             - Developed data transformation pipelines using Pulumi (IaC), orchestrating BigQuery, Workflows, and
             Eventarc. Used Jinja templating to refactor legacy YAML into modular configs, ensuring DRY code;
 
-            - Spearheaded the creation and adoption of a comprehensive SQL Style Guide as part of the DE chapter,
-            standardizing and automating development practices through SQLFluff to streamline code reviews;
+            - Replaced orphaned Domo pipelines and dashboards with a reliable pipeline in GCP, restoring critical
+            alerting for internet outage patterns;
 
-            - Restored critical alerting for internet outage pattern identification by leading the migration of legacy orphaned
-            Domo pipelines and dashboards into a reliable replacement in GCP, resolving service gaps;
+            - Led the creation and adoption of a SQL Style Guide as part of the DE chapter, automating it
+            through SQLFluff to streamline code reviews;
 
-            - Accelerated team growth by mentoring engineers across Brazil and Canada and conducting 30+ technical
-            interviews for DE/DA roles. Validated expertise by completing the GCP Professional Data Engineer certification.
+            - Mentored engineers across Brazil and Canada and conducted 30+ technical interviews for DE/DA roles;
+
+            - Placed 2nd out of 30+ teams in a company hackathon with an LLM tool that explains customer
+            journeys and churn.
 
       - layout: left
         title: Toggl
@@ -200,6 +208,30 @@ content:
             <img src="images/demo.png" width="570" />
             <img src="images/architecture_zoom.png" width="548" /> 
           </p>
+
+  - title: Certifications
+    layout: list
+    content:
+      - layout: left
+        title: Gemini Enterprise Certified Partner Specialist
+        sub_title: Google Cloud
+        caption: 2026
+      - layout: left
+        title: Professional Data Engineer
+        link: https://fuwilliam.github.io/pdfs/ProfessionalDataEngineer20251115-31-p5lbwo.pdf
+        link_text: certificate
+        sub_title: Google Cloud
+        caption: 11/2025
+      - layout: left
+        title: SQL Analyst Associate
+        sub_title: Databricks Academy
+        caption: 06/2021
+      - layout: left
+        title: DA-100 Power BI
+        link: https://fuwilliam.github.io/pdfs/document.pdf
+        link_text: certificate
+        sub_title: Microsoft Data Analyst Associate
+        caption: 02/2021
 
   - title: Education # Title for the section
     layout: list # Type of content section (list/text)
